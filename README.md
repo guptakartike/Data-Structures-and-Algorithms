@@ -10,6 +10,7 @@
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/guptakartike/Data-Structures-and-Algorithms/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0035-search-insert-position](https://github.com/guptakartike/Data-Structures-and-Algorithms/tree/master/0035-search-insert-position) |
 | [0048-rotate-image](https://github.com/guptakartike/Data-Structures-and-Algorithms/tree/master/0048-rotate-image) |
+| [0049-group-anagrams](https://github.com/guptakartike/Data-Structures-and-Algorithms/tree/master/0049-group-anagrams) |
 | [0084-largest-rectangle-in-histogram](https://github.com/guptakartike/Data-Structures-and-Algorithms/tree/master/0084-largest-rectangle-in-histogram) |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/guptakartike/Data-Structures-and-Algorithms/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 | [0136-single-number](https://github.com/guptakartike/Data-Structures-and-Algorithms/tree/master/0136-single-number) |
@@ -111,6 +112,7 @@
 |  |
 | ------- |
 | [0018-4sum](https://github.com/guptakartike/Data-Structures-and-Algorithms/tree/master/0018-4sum) |
+| [0049-group-anagrams](https://github.com/guptakartike/Data-Structures-and-Algorithms/tree/master/0049-group-anagrams) |
 | [0451-sort-characters-by-frequency](https://github.com/guptakartike/Data-Structures-and-Algorithms/tree/master/0451-sort-characters-by-frequency) |
 | [0628-maximum-product-of-three-numbers](https://github.com/guptakartike/Data-Structures-and-Algorithms/tree/master/0628-maximum-product-of-three-numbers) |
 | [1329-sort-the-matrix-diagonally](https://github.com/guptakartike/Data-Structures-and-Algorithms/tree/master/1329-sort-the-matrix-diagonally) |
@@ -120,6 +122,7 @@
 | [0001-two-sum](https://github.com/guptakartike/Data-Structures-and-Algorithms/tree/master/0001-two-sum) |
 | [0012-integer-to-roman](https://github.com/guptakartike/Data-Structures-and-Algorithms/tree/master/0012-integer-to-roman) |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/guptakartike/Data-Structures-and-Algorithms/tree/master/0017-letter-combinations-of-a-phone-number) |
+| [0049-group-anagrams](https://github.com/guptakartike/Data-Structures-and-Algorithms/tree/master/0049-group-anagrams) |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/guptakartike/Data-Structures-and-Algorithms/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 | [0451-sort-characters-by-frequency](https://github.com/guptakartike/Data-Structures-and-Algorithms/tree/master/0451-sort-characters-by-frequency) |
 | [0496-next-greater-element-i](https://github.com/guptakartike/Data-Structures-and-Algorithms/tree/master/0496-next-greater-element-i) |
@@ -132,6 +135,7 @@
 | [0017-letter-combinations-of-a-phone-number](https://github.com/guptakartike/Data-Structures-and-Algorithms/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0020-valid-parentheses](https://github.com/guptakartike/Data-Structures-and-Algorithms/tree/master/0020-valid-parentheses) |
 | [0022-generate-parentheses](https://github.com/guptakartike/Data-Structures-and-Algorithms/tree/master/0022-generate-parentheses) |
+| [0049-group-anagrams](https://github.com/guptakartike/Data-Structures-and-Algorithms/tree/master/0049-group-anagrams) |
 | [0165-compare-version-numbers](https://github.com/guptakartike/Data-Structures-and-Algorithms/tree/master/0165-compare-version-numbers) |
 | [0224-basic-calculator](https://github.com/guptakartike/Data-Structures-and-Algorithms/tree/master/0224-basic-calculator) |
 | [0257-binary-tree-paths](https://github.com/guptakartike/Data-Structures-and-Algorithms/tree/master/0257-binary-tree-paths) |
